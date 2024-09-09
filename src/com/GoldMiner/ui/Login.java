@@ -1,12 +1,19 @@
 package com.GoldMiner.ui;
 
 import com.GoldMiner.util.DataBase;
+
 import javax.swing.*;
 import java.awt.*;
 
-import static com.GoldMiner.util.Img.*;
+import static com.GoldMiner.util.Img.loginbg;
+import static com.GoldMiner.util.Img.logo;
 
 public class Login extends JFrame {
+    /**
+     * 构造一个登录窗口对象
+     *
+     * @throws Exception 如果在创建登录窗口对象时发生异常
+     */
     public Login() throws Exception {
         //数据库
         DataBase db = new DataBase();

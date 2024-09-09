@@ -1,7 +1,9 @@
 package com.GoldMiner.util;
 
 import com.GoldMiner.ui.GameMain;
+
 import java.awt.*;
+
 import static com.GoldMiner.util.Img.hook;
 
 /**
@@ -23,6 +25,11 @@ public class Line {
         this.gameMain = gameMain;
     }
 
+    /**
+     * 重写paint方法，绘制界面上的各种图形。
+     *
+     * @param g Graphics对象，用于在组件上进行绘制。
+     */
     public void paint(Graphics g) {
         logic();//金块碰撞逻辑
         //通过状态画线
